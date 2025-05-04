@@ -18,17 +18,15 @@
 
 [2-6 Guess](#2-6-Guess)
 
-[2-7 NBO](#2-7-NBO)
+[2-7 PBC](#2-7-PBC)
 
 [2-8 Solvation](#2-8-Solvation)
 
-[2-9 PCB](#2-8-PCB)
+[2-9 Additional Input Panel](#2-9-Additional-Input-Panel)
 
-[2-10 Additional Input Panel](#2-10-Additional-Input-Panel)
+[2-10 Preview](#2-10-Preview)
 
-[2-11 Preview](#2-11-Preview)
-
-[2-12 Submit](#2-12-Submit)
+[2-11 Submit](#2-11-Submit)
 
 [3. Opening the Optimized structure](#3-Opening-the-Optimized-structure)
 
@@ -73,11 +71,9 @@ The wavefunction type (closed shell vs. open shell). The default is an unspecifi
 |Spin|The Spin fields specify the molecule’s spin multiplicity.|
 
 
-The Custom item on the second menu from the left—the theoretical method menu—can be used to specify a method other than those available via the menu(s). Place the desired method keyword in the text area that appears.
  
-The Basis Set menus allow the selection of the basis set to be used in the calculation. Polarization functions and diffuse functions may be added to the basis set, using the corresponding menus in this line. Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area. You may enter any basis set keyword in the name field. 
+The Basis Set menus allow the selection of the basis set to be used in the calculation. Polarization functions may be added to the basis set, using the corresponding menus in this line. Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area. You may enter any basis set keyword in the name field. 
 
-GaussView will select values for these fields based on the molecular structure. They may be modified as needed. 
 
 ### 2-3 Title
 This panel holds a field used for the Gaussian title section (designed to contain a brief description of the job). Type your description into the text box.
@@ -106,28 +102,27 @@ _The Full Path checkboxes control whether an absolute path (checked) or relative
  This panel allows you to select commonly used general calculation options.
 ### 2-6 Guess
 This panel contains settings related to the initial guess. Consult the discussion of the Guesskeyword in the Gaussian User’s Reference for full details on these options.
-### 2-7 NBO
-This panel is used to select NBO analysis at the conclusion of the Gaussian job.
+
+### 2-7 PBC
+This panel is used to specify options to the Gaussian PBC keyword.
+
 ### 2-8 Solvation
 This panel allows you to specify that the calculation is to be performed in solution rather than in the gas phase.
 
 ![](https://github.com/Triumphany/structure/blob/main/8.png)
 
 
-### 2-9 PCB
-This panel is used to specify options to the Gaussian PBC keyword.
-
-### 2-10 Additional Input Panel
+### 2-9 Additional Input Panel
 The final panel in the Gaussian Calculation Setup dialog is labeled Add. Inp. It may be used to enter any additional input section(s) required by the calculation you plan to run.
 The Additional Keywords field below the panel area is used to enter any desired Gaussian keyword and/or option. Note that you must include the keyword for every option in this field even if it already appears in the route section as a result of panel item selection.
 
 
-### 2-11 Preview
+### 2-10 Preview
 In the review window check the input file. This review file includes all the details of the numbers of atoms and their coordination. All the details of the calculation methods, basis sets, spins, etc. must be in shown in the preview.
 
 ![](https://github.com/Triumphany/structure/blob/main/6.png)
 
-### 2-12 Submit
+### 2-11 Submit
 The buttons at the bottom of the dialog have the following effects:
 
 ![](https://github.com/Triumphany/structure/blob/main/7.png)
