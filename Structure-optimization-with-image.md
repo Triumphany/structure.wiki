@@ -88,7 +88,7 @@ This panel is used for entering Link 0 commands for the job.
 
 |      **Information**   | **Description** |
 ---|---
-| Memory Limit |Don't use: Do not %Mem include in the input file. value: Use the selected value (in megawords).Specify: Use the specified value and units      |
+| Memory Limit |Don't use: Do not %Mem include in the input file. Value: Use the selected value (in megawords).Specify: Use the specified value and units      |
 | Shared Processor |Don't use: Do not include %NProcShared in the input file. value: Use the selected number of processors.Specify: Use the value specified in the text field that appears with the option. |
 | Chkpoint file |Default name: Include %Chk with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ...button to navigate to a file. Don't save: Do not include %Chk in the input file. See the note below.|
 | Oldchk file |No: Do not include %OldChk in the input file. Default name: Include %OldChk with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ... button to navigate to a file.|
