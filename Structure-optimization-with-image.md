@@ -35,6 +35,8 @@ Write about the view points of the structure and the software
 You can create the structure in the gaussian using the tools or you can import it. The supported file that you can import are.....
 ## 2. Calculation setup
 
+![](https://github.com/Triumphany/structure/blob/main/Picture1.png)
+
 Once the desired molecule is completed, you can use the Calculate=>Gaussian Calculation Setup menu path to open the Gaussian Calculation Setup dialog.
 
 This dialog allows you to set up virtually all types of Gaussian calculations and to submit them from GaussView. The route section that GaussView is generating appears at the top of the dialog, and it is constantly updated as you make selections in the dialog’s various panels.
@@ -63,8 +65,14 @@ The Charge and Spin fields specify the molecule’s charge and spin multiplicity
 
 ### 2-3 Title
 This panel holds a field used for the Gaussian title section (designed to contain a brief description of the job). Type your description into the text box.
+
+
+![](https://github.com/Triumphany/structure/blob/main/Picture8.png)
+
 ### 2-4 Link0
 This panel is used for entering Link 0 commands for the job.
+
+![](https://github.com/Triumphany/structure/blob/main/Picture6.png)
 
 
 |      Information   | Description |
@@ -87,9 +95,11 @@ This panel contains settings related to the initial guess. Consult the discussio
 
 ### 2-7 NBO
 This panel is used to select NBO analysis at the conclusion of the Gaussian job.
-### 2-8 Solvation
 
+### 2-8 Solvation
 This panel allows you to specify that the calculation is to be performed in solution rather than in the gas phase.
+
+![](https://github.com/Triumphany/structure/blob/main/Picture5.png)
 
 
 ### 2-9 PCB
@@ -102,9 +112,12 @@ The Additional Keywords field below the panel area is used to enter any desired 
 
 ### 2-11 Preview
 In the review window check the input file. This review file includes all the details of the numbers of atoms and their coordination. All the details of the calculation methods, basis sets, spins, etc. must be in shown in the preview.
+![](https://github.com/Triumphany/structure/blob/main/Picture3.png)
 
 ### 2-12 Submit
 
+
+![](https://github.com/Triumphany/structure/blob/main/Picture2.png)
 
 The buttons at the bottom of the dialog have the following effects:
 * Submit: Starts a Gaussian calculation using the current input file. You will be prompted to save the input file if you have not already done so.
