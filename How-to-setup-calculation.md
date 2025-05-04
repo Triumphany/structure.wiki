@@ -8,7 +8,7 @@
 
 [2-1 Job type](#2-1-Job-type)
 
-[2-2 Method](#2-2-Mthod)
+[2-2 Method](#2-2-Method)
 
 [2-3 Title](#2-3-Title)
 
@@ -16,17 +16,19 @@
 
 [2-5 General](#2-5-General)
 
-[2-6 Pop.](#2-6-Pop.)
+[2-6 Guess](#2-6-Guess)
 
-[2-7 PCB](#2-7-PCB)
+[2-7 NBO](#2-7-NBO)
 
 [2-8 Solvation](#2-8-Solvation)
 
-[2-9 Additional Input Panel](#2-9-Additional-Input-Panel)
+[2-9 PCB](#2-8-PCB)
 
-[2-10 Preview](#2-10-Preview)
+[2-10 Additional Input Panel](#2-10-Additional-Input-Panel)
 
-[2-11 Submit](#2-11-Submit)
+[2-11 Preview](#2-11-Preview)
+
+[2-12 Submit](#2-12-Submit)
 
 [3. Opening the Optimized structure](#3-Opening-the-Optimized-structure)
 
