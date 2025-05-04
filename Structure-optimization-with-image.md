@@ -42,13 +42,20 @@ You can create the structure in the gaussian using the tools or you can import i
 ## 2. Calculation setup
 Once the desired molecule is completed, you can use the **Calculate=>Gaussian Calculation Setup** menu path to open the Gaussian Calculation Setup dialog.
 
+![](https://github.com/Triumphany/structure/blob/main/1.png)
+
 This dialog allows you to set up virtually all types of Gaussian calculations and to submit them from GaussView. The route section that GaussView is generating appears at the top of the dialog, and it is constantly updated as you make selections in the dialog’s various panels.
 
 ### 2-1 Job Type
 The specified type of job appears in the top popup menu. The default is a single point energy calculation. The remaining fields in the panel represent common options for the selected job type.
 
+![](https://github.com/Triumphany/structure/blob/main/2.png)
+
 ### 2-2 Method
  This panel specifies the quantum mechanical method to be used in a calculation. The factory default method is a ground state, closed shell **Hartree-Fock** calculation using the **3-21G basis set**, but you can modify this with the Gaussian Setup Preferences
+
+![](https://github.com/Triumphany/structure/blob/main/3.png)
+
 |Method| Basis Set | 
 ---|---
 
@@ -74,8 +81,13 @@ GaussView will select values for these fields based on the molecular structure. 
 
 ### 2-3 Title
 This panel holds a field used for the Gaussian title section (designed to contain a brief description of the job). Type your description into the text box.
+
+![](https://github.com/Triumphany/structure/blob/main/4.png)
+
 ### 2-4 Link0
 This panel is used for entering Link 0 commands for the job.
+
+![](https://github.com/Triumphany/structure/blob/main/5.png)
 
 
 |      **Information**   | **Description** |
@@ -98,36 +110,10 @@ This panel contains settings related to the initial guess. Consult the discussio
 This panel is used to select NBO analysis at the conclusion of the Gaussian job.
 ### 2-8 Solvation
 This panel allows you to specify that the calculation is to be performed in solution rather than in the gas phase.
-List of solvation models included in this package
-* Default
-* IEFPCM
-* SMD
-* I-PCM Model
-* SCI-PCM Model
-* CPCM
 
-Choose the solvents from the list
-* Water
-* DMSO (Dimethyl sulfoxide)
-* Nitro-methane
-* Acetonitrile
-* Methanol
-* Ethanol
-* Acetone
-* Dichloro-methane (DCM)
-* Dichloro-ethane
-* THF (Tetrahydrofuran)
-* Aniline
-* Chlorobenzene
-* Chloroform
-* Diethyl ether
-* Toluene
-* Benzene
-* CCl4 (Carbon tetrachloride)
-* Cyclohexane
-* Heptane
+![](https://github.com/Triumphany/structure/blob/main/8.png)
 
-Other
+
 ### 2-9 PCB
 This panel is used to specify options to the Gaussian PBC keyword.
 
@@ -139,8 +125,13 @@ The Additional Keywords field below the panel area is used to enter any desired 
 ### 2-11 Preview
 In the review window check the input file. This review file includes all the details of the numbers of atoms and their coordination. All the details of the calculation methods, basis sets, spins, etc. must be in shown in the preview.
 
+![](https://github.com/Triumphany/structure/blob/main/6.png)
+
 ### 2-12 Submit
 The buttons at the bottom of the dialog have the following effects:
+
+![](https://github.com/Triumphany/structure/blob/main/7.png)
+
 * **Submit**: Starts a Gaussian calculation using the current input file. You will be prompted to save the input file if you have not already done so.
 * **Quick Launch**: Launches a Gaussian job without further ado (more information here).
 * **Cancel**: Closes the dialog box and returns all selections to their default values.
