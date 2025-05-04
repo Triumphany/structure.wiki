@@ -45,20 +45,34 @@ The specified type of job appears in the top popup menu. The default is a single
  This panel specifies the quantum mechanical method to be used in a calculation. The factory default method is a ground state, closed shell Hartree-Fock calculation using the 3-21G basis set, but you can modify this with the Gaussian Setup Preferences
 |Method| Basis Set | 
 ---|---
+
+
+The fields in the Method line specify the following items: 
+Whether the calculation is for a ground state (the default) or an excited state. If the latter, then the desired excited state method should be selected. 
+The theoretical method. For some choices, a fourth field will appear. It is used to select the specific method of the given type. For example, in the figure above, the method field is set to DFT, and the fourth field selects the B3LYP functional. 
+The wavefunction type (closed shell vs. open shell). The default is an unspecified type. The Restricted, Unrestricted, and Restricted-Open selections prepend R, U, and RO to the method keyword (respectively). 
+The Custom item on the second menu from the left—the theoretical method menu—can be used to specify a method other than those available via the menu(s). Place the desired method keyword in the text area that appears. 
+The Basis Set menus allow the selection of the basis set to be used in the calculation. Polarization functions and diffuse functions may be added to the basis set, using the corresponding menus in this line. Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area. You may enter any basis set keyword in the name field. 
+
+The Charge and Spin fields specify the molecule’s charge and spin multiplicity. GaussView will select values for these fields based on the molecular structure. They may be modified as needed. 
+
 ### 2-3 Title
 This panel holds a field used for the Gaussian title section (designed to contain a brief description of the job). Type your description into the text box.
 ### 2-4 Link0
 This panel is used for entering Link 0 commands for the job.
 
 
-|         | Operation |
+|      Information   | Description |
 ---|---
-| Memory Limit |        |
-| Shared Processor |   |
-| Chkpoint file |     |
-| Oldchk file |       |
-| Read-write file |    |
-| Linda Worker|        |
+| Memory Limit |Don't use: Do not %Mem include in the input file. value: Use the selected value (in megawords).Specify: Use the specified value and units      |
+| Shared Processor |Don't use: Do not include %NProcShared in the input file. value: Use the selected number of processors.Specify: Use the value specified in the text field that appears with the option. |
+| Chkpoint file |Default name: Include %Chk with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ...button to navigate to a file. Don't save: Do not include %Chk in the input file. See the note below.|
+| Oldchk file |No: Do not include %OldChk in the input file. Default name: Include %OldChk with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ... button to navigate to a file.|
+| Read-write file |  Don't save: Do not include %RW in the input file. Default name: Include %RW with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ... button to navigate to a file.|
+| Linda Worker|  Don't use: Do not include %LindaWorkers in the input file. Specify: Use the value specified in the text field.|
+
+_Note: If you remove the specification for the name and location of the checkpoint file, you will not be able to visualize output automatically from this job. _
+_The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the %Chk or %OldChk Link 0 command. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it it. _
 
 ### 2-5 General
  This panel allows you to select commonly used general calculation options.
