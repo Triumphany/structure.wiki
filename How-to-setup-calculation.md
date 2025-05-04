@@ -144,7 +144,7 @@ The buttons at the bottom of the dialog have the following effects:
 * **Submit**: Starts a Gaussian calculation using the current input file. You will be prompted to save the input file if you have not already done so.
 * **Quick Launch**: Launches a Gaussian job without further ado (more information here).
 * **Cancel**: Closes the dialog box and returns all selections to their default values.
-* **Edit**: Allows direct access to the input file with an external text editor. The input file is not available for editing until it has been saved with GaussView.
+* **Edit**: Allows direct access to the input file with an external text editor. The input file is not available for editing until it has been saved with Gauss View.
 * **Retain**: Closes the dialog box. Current selections are retained, but the input file is not created/updated, and no Gaussian job is submitted.
 * **Defaults**: Returns all items to their default values. 
 
