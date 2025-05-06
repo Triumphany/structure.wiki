@@ -62,7 +62,7 @@ The wavefunction type (closed shell vs. open shell). The default is an unspecifi
 |Method||
 |Basis Set||
 |Spin|The Restricted, Unrestricted, and Restricted-Open selections prepend R, U, and RO to the method keyword (respectively).|
-|(*,**)|Add functions of angular momentum type 1 grater than occupied in bonding atoms. |
+|(*,**)|Add functions of angular momentum type 1 greater than occupied in bonding atoms. |
 |Charge|The Charge fields specify the molecule’s charge.|
 |Spin|The Spin fields specify the molecule’s spin multiplicity.|
  
@@ -87,7 +87,7 @@ This panel is used for entering Link 0 commands for the job.
 | Linda Worker|Do not include **%LindaWorkers** in the input file.Use the value specified in the text field.|
 
 _Note: If you remove the specification for the name and location of the checkpoint file, you will not be able to visualize output automatically from this job._
-_The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the **%Chk** or **%OldChk** Link 0 command. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it it._
+_The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the **%Chk** or **%OldChk** Link 0 command. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it._
 
 ### 2-5 General
  This panel allows you to select commonly used general calculation options.
@@ -136,7 +136,7 @@ The Additional Keywords field below the panel area is used to enter any desired 
 
 
 ### 2-11 Preview
-In the review window check the input file. This review file includes all the details of the numbers of atoms and their coordination. All the details of the calculation methods, basis sets, spins, etc. must be in shown in the preview.
+In the review window check the input file. This review file includes all the details of the numbers of atoms and their coordination. All the details of the calculation methods, basis sets, spins, etc. must be shown in the preview.
 
 ### 2-12 Submit
 The buttons at the bottom of the dialog have the following effects:
