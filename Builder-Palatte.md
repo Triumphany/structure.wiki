@@ -1,0 +1,62 @@
+# Builder palette
+The Builder palette includes the buttons for viewing and modifying the structural parameters of molecules. To open the builder palette click on **Builder** from the toolbar or **View=>Builder**
+
+
+The buttons have the following uses:
+
+|Element Fragment|Open the Element Fragments palette.|
+---|---
+|Ring Fragment|Access a palette of ring structures.|
+|R-Group Fragment| Summon a palette of functional group fragments.|
+|Biological Fragment| Summon a palette of amino acid and nucleoside fragments.|
+|Custom Fragment| Access a custom fragment library.|
+|New Molecule Group| Create a new molecule (per submenu selection).|
+|Rebond| Initiates a rebonding process in which GaussView reidentifies bonded atoms, based on a distance algorithm. Note that Gaussian usually does not use the bond information on the screen for calculations. This information is presented primarily to make it convenient for you to visualize the chemistry of the molecule.|
+|Current Fragment| Submenu displays a list of fragments of the checked type.|
+|Place Fragment at Centroid of Selected Atoms| Places an atom at the centroid position of the currently selected atoms.|
+|Modify Bond| Access the Bond SmartSlide dialog after two atoms are selected.|
+|Modify Angle| Access Angle SmartSlide dialog after three atoms are selected.|
+|Modify Dihedral| Access Dihedral SmartSlide dialog after four atoms are selected.|
+|Inquire| Examine structural data for the current molecule.|
+|Add Valence| Add an additional hydrogen to the selected atom.|
+|Delete Atom| Eliminate atoms and/or open valences (dangling half bonds).|
+|Invert Atom| Invert molecular structure about a selected atom.|
+|Select Atoms by Clicking| Select atoms by clicking on them.|
+|Select Atoms by Rubberband| Select atoms by clicking and dragging a marquee enclosing them.|
+|Select Atoms by Brush| Select atoms by clicking and dragging a marquee enclosing them.|
+|Deselect All Atoms| Deselect all currently selected atoms.|
+|Select All Atoms| Select all atoms.|
+|Symmetrize| Apply point group symmetry to the current model.| 
+
+## 1.1 Element Fragment:
+To open the element fragment palette **View=>Builder=>Element Fragment**.
+The Element Fragments palette allows you to select an element from the periodic table. 
+* The various possible coordination patterns for the selected element are shown at the bottom of the window (see below). 
+* The default element type is tetrahedral carbon.
+
+_Note:_
+_1. The available hybridization (connectivity) variations for the selected element appear along the bottom of the palette._
+_2. The question mark button, when clicked, provides information about the next field you click._
+
+
+## 1-2 Ring Fragment: Access a palette of ring structures.
+The Ring Fragments window allows you to select from a series of AM1-optimized ring structures. 
+
+## 1-3 R-Group Fragment: 
+Summon a palette of functional group fragments. **View=>Builder=>R-Group Fragment**.
+The R-Group Fragments window allows you to select from a series of AM1-optimized functional group fragments. 
+* The default group is carbonyl (formaldehyde). 
+* Use this palette to select the desired functional group.
+_Note:_
+_Several of the fragments use non-traditional bonding. These fragments include a five-member ring with an open bond perpendicular to the plane of the ring: an n5-cyclopentadienyl ligand for use in constructing organometallic systems (circled above)._
+
+
+## 1-4 Biological Fragment: 
+Summon a palette of amino acid and nucleoside fragments.**View=>Builder=>Bio Fragment**
+The Biological Fragments palette presents a set of AM1-preoptimized fragments useful to biological researchers: the amino acids and various DNA bases. 
+* The default biological fragment is Alanine Central Residue.
+* Use the various fields in this window to select amino acids and DNA bases.
+The Type field allows you to select either Amino Acid or Nucleoside. 
+* When Amino Acid is selected, the left popup menu below the Type field can be used to select the desired amino acid, and the right popup menu in that line allows you to specify the structural form as Central Fragment, Amino-Terminal Fragment, or Carboxyl-Terminal Fragment (the last two are the N-terminated and C-terminated forms, respectively).
+* When the Type field is set to Nucleoside, the left popup menu below the Type field can be used to select the desired DNA base (nucleic acid fragment), and the right popup menu in that line allows you to specify the structural form as Central Fragment, C3’-Terminal Fragment, C5’-Terminal Fragment, or Free Nucleoside. 
+
