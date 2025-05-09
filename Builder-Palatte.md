@@ -1,11 +1,27 @@
 # Builder palette
+
+## Table of Content
+
+[Table for buttons have the following uses](#Table-for-buttons-have-the-following-uses)
+
+[Element Fragment](#Element-Fragment)
+
+[Ring Fragment](#Ring-Fragment)
+
+[R-Group Fragment](#R-Group-Fragment)
+
+[Biological Fragment](#Biological-Fragment)
+
+
 The Builder palette includes the buttons for viewing and modifying the structural parameters of molecules. To open the builder palette click on **Builder** from the toolbar or **View=>Builder**
 
 
-The buttons have the following uses:
+## Table for buttons have the following uses:
 
-|Element Fragment|Open the Element Fragments palette.|
+
+|Tool|Function|
 ---|---
+|Element Fragment|Open the Element Fragments palette.|
 |Ring Fragment|Access a palette of ring structures.|
 |R-Group Fragment| Summon a palette of functional group fragments.|
 |Biological Fragment| Summon a palette of amino acid and nucleoside fragments.|
@@ -28,7 +44,7 @@ The buttons have the following uses:
 |Select All Atoms| Select all atoms.|
 |Symmetrize| Apply point group symmetry to the current model.| 
 
-## 1.1 Element Fragment:
+## Element Fragment
 To open the element fragment palette **View=>Builder=>Element Fragment**.
 The Element Fragments palette allows you to select an element from the periodic table. 
 * The various possible coordination patterns for the selected element are shown at the bottom of the window (see below). 
@@ -39,10 +55,12 @@ _1. The available hybridization (connectivity) variations for the selected eleme
 _2. The question mark button, when clicked, provides information about the next field you click._
 
 
-## 1-2 Ring Fragment: Access a palette of ring structures.
+## Ring Fragment
+
+Access a palette of ring structures.
 The Ring Fragments window allows you to select from a series of AM1-optimized ring structures. 
 
-## 1-3 R-Group Fragment: 
+## R-Group Fragment 
 Summon a palette of functional group fragments. **View=>Builder=>R-Group Fragment**.
 The R-Group Fragments window allows you to select from a series of AM1-optimized functional group fragments. 
 * The default group is carbonyl (formaldehyde). 
@@ -51,7 +69,7 @@ _Note:_
 _Several of the fragments use non-traditional bonding. These fragments include a five-member ring with an open bond perpendicular to the plane of the ring: an n5-cyclopentadienyl ligand for use in constructing organometallic systems (circled above)._
 
 
-## 1-4 Biological Fragment: 
+## Biological Fragment 
 Summon a palette of amino acid and nucleoside fragments.**View=>Builder=>Bio Fragment**
 The Biological Fragments palette presents a set of AM1-preoptimized fragments useful to biological researchers: the amino acids and various DNA bases. 
 * The default biological fragment is Alanine Central Residue.
