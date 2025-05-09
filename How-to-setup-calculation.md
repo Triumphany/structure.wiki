@@ -52,21 +52,24 @@ The specified type of job appears in the top popup menu. The default is a single
  This panel specifies the quantum mechanical method to be used in a calculation. The factory default method is a ground state, closed shell **Hartree-Fock** calculation using the **3-21G basis set**, but you can modify this with the Gaussian Setup Preferences
 
 The fields in the Method line specify the following items: 
-Whether the calculation is for a ground state (the default) or an excited state. If the latter, then the desired excited state method should be selected. 
-The theoretical method. For some choices, a fourth field will appear. It is used to select the specific method of the given type. For example, in the figure above, the method field is set to **DFT**, and the fourth field selects the **B3LYP functional**. 
 
-The wavefunction type (closed shell vs. open shell). The default is an unspecified type.
+* Whether the calculation is for a ground state (the default) or an excited state. 
+
+* If the latter, then the desired excited state method should be selected. 
+
+* The method field is set to **DFT**, and the fourth field selects the **B3LYP functional**. 
+
+* The wavefunction type (closed shell vs. open shell). The default is an unspecified type.
 
 |Function | Description | 
 ---|---
-|Method||
-|Basis Set||
+|Method|Quantum mechanical method to be used in a calculation|
 |Spin|The Restricted, Unrestricted, and Restricted-Open selections prepend R, U, and RO to the method keyword (respectively).|
 |(*,**)|Add functions of angular momentum type 1 greater than occupied in bonding atoms. |
 |Charge|The Charge fields specify the molecule’s charge.|
 |Spin|The Spin fields specify the molecule’s spin multiplicity.|
  
-The Basis Set menus allow the selection of the basis set to be used in the calculation. Polarization functions and diffuse functions may be added to the basis set, using the corresponding menus in this line. 
+The Basis Set menus allow the selection of the basis set to be used in the calculation. 
 
 _Note: Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area. You may enter any basis set keyword in the name field._
 
@@ -79,7 +82,7 @@ This panel is used for entering Link 0 commands for the job.
 
 |      **Information**   | **Description** |
 ---|---
-| Memory Limit |Don't use: Do not **%Mem** include in the input file. value: Use the selected value (in megawords).Specify: Use the specified value and units      |
+| Memory Limit |Use default memory (MW) by omitting %Mem, or set explicitly|
 | Shared Processor |Do not include **%NProcShared** in the input file. Use the value specified in the text field that appears with the option. |
 | Chkpoint file |Include **%Chk** with a name derived from the input filename. Use the name specified in the input field. Use the ...button to navigate to a file.|
 | Oldchk file |Do not include **%OldChk** in the input file. Include **%OldChk** with a name derived from the input filename. Use the name specified in the input field.|
@@ -131,8 +134,15 @@ Choose the solvents from the list
 This panel is used to specify options to the Gaussian PBC keyword.
 
 ### 2-10 Additional Input Panel
-The final panel in the Gaussian Calculation Setup dialog is labeled Add. Inp. It may be used to enter any additional input section(s) required by the calculation you plan to run.
-The Additional Keywords field below the panel area is used to enter any desired Gaussian keyword and/or option. Note that you must include the keyword for every option in this field even if it already appears in the route section as a result of panel item selection.
+The final panel in the Gaussian Calculation Setup dialog is labeled Add. Inp. 
+
+* It may be used to enter any additional input section(s) required by the calculation you plan to run.
+
+* The Additional Keywords field below the panel area is used to enter any desired Gaussian keyword and/or option. 
+
+_Note_
+
+_1. You must include the keyword for every option in this field even if it already appears in the route section as a result of panel item selection._
 
 
 ### 2-11 Preview
