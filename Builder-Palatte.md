@@ -15,6 +15,7 @@
 
 The Builder palette includes the buttons for viewing and modifying the structural parameters of molecules. To open the builder palette click on **Builder** from the toolbar or **View=>Builder**
 
+![](https://github.com/Triumphany/structure/blob/main/Picture1.png)
 
 ## Table for buttons have the following uses:
 
