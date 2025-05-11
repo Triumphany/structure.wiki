@@ -79,18 +79,22 @@ Triazine |   |   | Fused polyaromatics
 ## R-Group Fragment 
 Summon a palette of functional group fragments. **View=>Builder=>R-Group Fragment**.
 The R-Group Fragments window allows you to select from a series of AM1-optimized functional group fragments. 
-* The default group is carbonyl (formaldehyde). 
+* The default group is carbonyl ([Formaldehyde](https://en.wikipedia.org/wiki/Formaldehyde)). 
 * Use this palette to select the desired functional group.
 _Note:_
 _Several of the fragments use non-traditional bonding. These fragments include a five-member ring with an open bond perpendicular to the plane of the ring: an n5-cyclopentadienyl ligand for use in constructing organometallic systems (circled above)._
 
 
 ## Biological Fragment 
-Summon a palette of amino acid and nucleoside fragments.**View=>Builder=>Bio Fragment**
-The Biological Fragments palette presents a set of AM1-preoptimized fragments useful to biological researchers: the amino acids and various DNA bases. 
-* The default biological fragment is Alanine Central Residue.
-* Use the various fields in this window to select amino acids and DNA bases.
-The Type field allows you to select either Amino Acid or Nucleoside. 
-* When Amino Acid is selected, the left popup menu below the Type field can be used to select the desired amino acid, and the right popup menu in that line allows you to specify the structural form as Central Fragment, Amino-Terminal Fragment, or Carboxyl-Terminal Fragment (the last two are the N-terminated and C-terminated forms, respectively).
-* When the Type field is set to Nucleoside, the left popup menu below the Type field can be used to select the desired DNA base (nucleic acid fragment), and the right popup menu in that line allows you to specify the structural form as Central Fragment, C3’-Terminal Fragment, C5’-Terminal Fragment, or Free Nucleoside. 
+Summon a palette of [amino acid](https://en.wikipedia.org/wiki/Amino_acid) and nucleoside fragments.**View=>Builder=>Bio Fragment**
+The Biological Fragments palette presents a set of AM1-preoptimized fragments useful to biological researchers: the [amino acid](https://en.wikipedia.org/wiki/Amino_acid) and various [DNA bases](https://en.wikipedia.org/wiki/Nucleotide_base). 
+* The default biological fragment is [Alanine](https://en.wikipedia.org/wiki/Alanine) Central Residue.
+* Use the various fields in this window to select [amino acid](https://en.wikipedia.org/wiki/Amino_acid) and [DNA bases](https://en.wikipedia.org/wiki/Nucleotide_base).
+The Type field allows you to select either [amino acid](https://en.wikipedia.org/wiki/Amino_acid) or Nucleoside. 
+* For [amino acid](https://en.wikipedia.org/wiki/Amino_acid), 
+     1. Left popup menu below the Type field can be used to select the desired [amino acid](https://en.wikipedia.org/wiki/Amino_acid), 
+     2. Right popup menu in that line allows you to specify the structural form as **Central Fragment**, **Amino-Terminal** Fragment, or **Carboxyl-Terminal** Fragment (the last two are the N-terminated and C-terminated forms, respectively).
+* For Nucleoside, 
+     1. Left popup menu below the Type field can be used to select the desired [DNA bases](https://en.wikipedia.org/wiki/Nucleotide_base) (nucleic acid fragment), 
+     2. Right popup menu in that line allows you to specify the structural form as Central Fragment, C3’-Terminal Fragment, C5’-Terminal Fragment, or Free Nucleoside. 
 
