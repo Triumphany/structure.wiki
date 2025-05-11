@@ -38,18 +38,27 @@ This page discusses setting up Gaussian calculations with GaussView. It deals on
 
 
 ## 1. Structure in the gauss view
-You can create the structure in the gaussian using the tools or you can import it. The supported file that you can import are.....
+* You can create the structure in the gaussian using the tools or you can import the structure (.log, .mol,.pdb).
 
 ## 2. Calculation setup
-Once the desired molecule is completed, you can use the **Calculate=>Gaussian Calculation Setup** menu path to open the Gaussian Calculation Setup dialog.
 
-This dialog allows you to set up virtually all types of Gaussian calculations and to submit them from GaussView. The route section that GaussView is generating appears at the top of the dialog, and it is constantly updated as you make selections in the dialog’s various panels.
+* Once the desired molecule is completed, you can use the **Calculate=>Gaussian Calculation Setup** menu path to open the Gaussian Calculation Setup dialog.
+
+* This dialog allows you to set up virtually all types of Gaussian calculations and to submit them from GaussView. 
+
+* The route section that GaussView is generating appears at the top of the dialog, and it is constantly updated as you make selections in the dialog’s various panels.
 
 ### 2-1 Job Type
-The specified type of job appears in the top popup menu. The default is a single point energy calculation. The remaining fields in the panel represent common options for the selected job type.
+
+* The specified type of job appears in the top popup menu. 
+
+* The default is a single point energy calculation. The remaining fields in the panel represent common options for the selected job type.
 
 ### 2-2 Method
- This panel specifies the quantum mechanical method to be used in a calculation. The factory default method is a ground state, closed shell **Hartree-Fock** calculation using the **3-21G basis set**, but you can modify this with the Gaussian Setup Preferences
+
+* This panel specifies the quantum mechanical method to be used in a calculation. 
+
+* The factory default method is a ground state, closed shell **Hartree-Fock** calculation using the **3-21G basis set**, but you can modify this with the Gaussian Setup Preferences
 
 The fields in the Method line specify the following items: 
 
@@ -75,7 +84,10 @@ _Note: Select the Custom item at the bottom of the basis set menu to select a ba
 
 
 ### 2-3 Title
-This panel holds a field used for the Gaussian title section (designed to contain a brief description of the job). Type your description into the text box.
+This panel holds a field used for the Gaussian title section (designed to contain a brief description of the job). 
+
+* Type your description into the text box.
+
 ### 2-4 Link0
 This panel is used for entering Link 0 commands for the job.
 
@@ -95,7 +107,10 @@ _The Full Path checkboxes control whether an absolute path (checked) or relative
 ### 2-5 General
  This panel allows you to select commonly used general calculation options.
 ### 2-6 Guess
-This panel contains settings related to the initial guess. Consult the discussion of the Guesskeyword in the Gaussian User’s Reference for full details on these options.
+This panel contains settings related to the initial guess. 
+
+* Consult the discussion of the Guesskeyword in the Gaussian User’s Reference for full details on these options.
+
 ### 2-7 NBO
 This panel is used to select NBO analysis at the conclusion of the Gaussian job.
 ### 2-8 Solvation
@@ -146,7 +161,11 @@ _1. You must include the keyword for every option in this field even if it alrea
 
 
 ### 2-11 Preview
-In the review window check the input file. This review file includes all the details of the numbers of atoms and their coordination. All the details of the calculation methods, basis sets, spins, etc. must be shown in the preview.
+In the review window check the input file. 
+
+* This review file includes all the details of the numbers of atoms and their coordination. 
+
+* All the details of the calculation methods, basis sets, spins, etc. must be shown in the preview.
 
 ### 2-12 Submit
 The buttons at the bottom of the dialog have the following effects:
