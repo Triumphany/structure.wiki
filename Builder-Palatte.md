@@ -28,7 +28,7 @@ The Builder palette includes the buttons for viewing and modifying the structura
 |Biological Fragment| Summon a palette of amino acid and nucleoside fragments.|
 |Custom Fragment| Access a custom fragment library.|
 |New Molecule Group| Create a new molecule (per submenu selection).|
-|Rebond| Initiates a rebonding process in which GaussView reidentifies bonded atoms, based on a distance algorithm. Note that Gaussian usually does not use the bond information on the screen for calculations. This information is presented primarily to make it convenient for you to visualize the chemistry of the molecule.|
+|Rebond| Reassigns bonds using a distance-based algorithm for visualization;not used in Gaussian’s actual calculations.|
 |Current Fragment| Submenu displays a list of fragments of the checked type.|
 |Place Fragment at Centroid of Selected Atoms| Places an atom at the centroid position of the currently selected atoms.|
 |Modify Bond| Access the Bond SmartSlide dialog after two atoms are selected.|
@@ -52,14 +52,29 @@ The Element Fragments palette allows you to select an element from the periodic 
 * The default element type is tetrahedral carbon.
 
 _Note:_
-_1. The available hybridization (connectivity) variations for the selected element appear along the bottom of the palette._
+_1. The available [hybridization](https://en.wikipedia.org/wiki/Orbital_hybridisation) (connectivity) variations for the selected element appear along the bottom of the palette._
 _2. The question mark button, when clicked, provides information about the next field you click._
 
 
 ## Ring Fragment
 
 Access a palette of ring structures.
-The Ring Fragments window allows you to select from a series of AM1-optimized ring structures. 
+The Ring Fragments window allows you to select from a series of optimized ring structures.
+
+[Aromatic Rings](https://en.wikipedia.org/wiki/Aromatic_compound) | [Aliphatic Rings](https://en.wikipedia.org/wiki/Aliphatic_compound) | [Heterocycles](https://en.wikipedia.org/wiki/Heterocyclic_compound) | [Polycyclic Systems](https://en.wikipedia.org/wiki/Polycyclic_compound)
+-- | -- | -- | --
+Benzene | Cyclopropane | Pyridine | Naphthalene
+Toluene | Cyclobutane | Pyrimidine | Anthracene
+Naphthalene | Cyclopentane | Pyrazine | Phenanthrene
+Anthracene | Cyclohexane (chair) | Triazine | Triphenylene
+Phenanthrene | Cyclooctane | Oxirane (epoxide) | Coronene
+Triphenylene | Cyclononane | Oxetane | cis-Decalin
+Coronene | Adamantane | Thiophene | trans-Decalin
+Pyridine | Cubane | Tetrahydrofuran (THF) | Indole
+Pyrimidine | Bicyclo[2.2.1]heptane | Cyclopentene | Tetralin
+Pyrazine | Norbornene |   | C₆₀ Fullerene
+Triazine |   |   | Fused polyaromatics
+
 
 ## R-Group Fragment 
 Summon a palette of functional group fragments. **View=>Builder=>R-Group Fragment**.
