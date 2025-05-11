@@ -66,21 +66,25 @@ The fields in the Method line specify the following items:
 
 * If the latter, then the desired excited state method should be selected. 
 
-* The method field is set to **DFT**, and the fourth field selects the **B3LYP functional**. 
+* If the method field is set to **DFT**, and the fourth field selects the **B3LYP functional**. 
 
 * The wavefunction type (closed shell vs. open shell). The default is an unspecified type.
 
 |Function | Description | 
 ---|---
 |Method|Quantum mechanical method to be used in a calculation|
+|Basis Set|Selection of the basis set to be used in the calculation|
 |Spin|The Restricted, Unrestricted, and Restricted-Open selections prepend R, U, and RO to the method keyword (respectively).|
 |(*,**)|Add functions of angular momentum type 1 greater than occupied in bonding atoms. |
 |Charge|The Charge fields specify the molecule’s charge.|
 |Spin|The Spin fields specify the molecule’s spin multiplicity.|
  
-The Basis Set menus allow the selection of the basis set to be used in the calculation. 
 
-_Note: Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area. You may enter any basis set keyword in the name field._
+_Note:_
+
+_1. Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area._
+
+_2. You may enter any basis set keyword in the name field._
 
 
 ### 2-3 Title
