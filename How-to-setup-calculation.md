@@ -101,8 +101,13 @@ This panel is used for entering Link 0 commands for the job.
 | Read-write file |Do not include **%RW** in the input file. Include **%RW** with a name derived from the input filename. Use the name specified in the input field.|
 | Linda Worker|Do not include **%LindaWorkers** in the input file.Use the value specified in the text field.|
 
-_Note: If you remove the specification for the name and location of the checkpoint file, you will not be able to visualize output automatically from this job._
-_The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the **%Chk** or **%OldChk** Link 0 command. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it._
+_Note:_
+
+_1. If you remove the specification for the name and location of the checkpoint file, you will not be able to visualize output automatically from this job._
+
+_2. The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the **%Chk** or **%OldChk** Link 0 command._ 
+
+_3. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it._
 
 ### 2-5 General
  This panel allows you to select commonly used general calculation options.
