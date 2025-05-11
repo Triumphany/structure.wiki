@@ -54,25 +54,28 @@ The specified type of job appears in the top popup menu. The default is a single
 
 ![](https://github.com/Triumphany/structure/blob/main/3.png)
 
-|Method| Basis Set | 
----|---
-
 The fields in the Method line specify the following items: 
 Whether the calculation is for a ground state (the default) or an excited state. If the latter, then the desired excited state method should be selected. 
-The theoretical method. For some choices, a fourth field will appear. It is used to select the specific method of the given type. For example, in the figure above, the method field is set to **DFT**, and the fourth field selects the **B3LYP functional**. 
+The theoretical method. For some choices, a fourth field will appear. For example, in the figure above, the method field is set to **DFT**, and the fourth field selects the **B3LYP functional**. 
 
 The wavefunction type (closed shell vs. open shell). The default is an unspecified type.
 
-|Item | Description | 
+|Function | Description | 
 ---|---
+|Method|Quantum mechanical method to be used in a calculation|
+|Basis Set|Selection of the basis set to be used in the calculation|
 |Spin|The Restricted, Unrestricted, and Restricted-Open selections prepend R, U, and RO to the method keyword (respectively).|
-|*,**|Add functions of angular momentum type 1 grater than occupied in bonding atoms. |
+|(*,**)|Add functions of angular momentum type 1 greater than occupied in bonding atoms. |
 |Charge|The Charge fields specify the molecule’s charge.|
 |Spin|The Spin fields specify the molecule’s spin multiplicity.|
-
-
  
-The Basis Set menus allow the selection of the basis set to be used in the calculation. Polarization functions may be added to the basis set, using the corresponding menus in this line. Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area. You may enter any basis set keyword in the name field. 
+
+_Note:_
+
+_1. Select the Custom item at the bottom of the basis set menu to select a basis set other than those that can be constructed via the controls in this area._
+
+_2. You may enter any basis set keyword in the name field._
+
 
 
 ### 2-3 Title
@@ -85,19 +88,22 @@ This panel is used for entering Link 0 commands for the job.
 
 ![](https://github.com/Triumphany/structure/blob/main/5.png)
 
-
 |      **Information**   | **Description** |
 ---|---
-| Memory Limit |Don't use: Do not %Mem include in the input file. Value: Use the selected value (in megawords).Specify: Use the specified value and units      |
-| Shared Processor |Don't use: Do not include %NProcShared in the input file. value: Use the selected number of processors.Specify: Use the value specified in the text field that appears with the option. |
-| Chkpoint file |Default name: Include %Chk with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ...button to navigate to a file. Don't save: Do not include %Chk in the input file. See the note below.|
-| Oldchk file |No: Do not include %OldChk in the input file. Default name: Include %OldChk with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ... button to navigate to a file.|
-| Read-write file |  Don't save: Do not include %RW in the input file. Default name: Include %RW with a name derived from the input filename. Specify: Use the name specified in the input field. Use the ... button to navigate to a file.|
-| Linda Worker|  Don't use: Do not include %LindaWorkers in the input file. Specify: Use the value specified in the text field.|
+| Memory Limit |Use default memory (MW) by omitting %Mem, or set explicitly|
+| Shared Processor |Do not include **%NProcShared** in the input file. Use the value specified in the text field that appears with the option. |
+| Chkpoint file |Include **%Chk** with a name derived from the input filename. Use the name specified in the input field. Use the ...button to navigate to a file.|
+| Oldchk file |Do not include **%OldChk** in the input file. Include **%OldChk** with a name derived from the input filename. Use the name specified in the input field.|
+| Read-write file |Do not include **%RW** in the input file. Include **%RW** with a name derived from the input filename. Use the name specified in the input field.|
+| Linda Worker|Do not include **%LindaWorkers** in the input file.Use the value specified in the text field.|
 
-_Note: If you remove the specification for the name and location of the checkpoint file, you will not be able to visualize output automatically from this job. _
-_The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the %Chk or %OldChk Link 0 command. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it it. _
+_Note:_
 
+_1. If you remove the specification for the name and location of the checkpoint file, you will not be able to visualize output automatically from this job._
+
+_2. The Full Path checkboxes control whether an absolute path (checked) or relative path (unchecked) is placed into the **%Chk** or **%OldChk** Link 0 command._ 
+
+_3. However, the full path will not appear in the Edit subpanel even when the box is checked. The ... buttons allow you to select a specific file by navigating it._
 ### 2-5 General
  This panel allows you to select commonly used general calculation options.
 ### 2-6 Guess
