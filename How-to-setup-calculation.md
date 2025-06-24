@@ -4,7 +4,7 @@
 
 [1. Structure in the gauss view](#1-Structure-in-the-gauss-view)
 
-[2. Calculation setup](#2-Calculation-setup)
+ [2. Calculation setup](#2-Calculation-setup)
 
 [2-1 Job type](#2-1-Job-type)
 
